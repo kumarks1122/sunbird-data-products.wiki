@@ -2,7 +2,7 @@
 ### Ashoc-scripts Reports Config
 ```javascript
 {
-    "rid": "string", // Required. report name "daily_metrics", "district_weekly"
+    "rid": "string", // Required. report id ("daily_metrics", "district_weekly"...)
     "context": {
         "download_path": "string", // Required. local file path to store and process files
         "mode": "string", // Required. mode of the report process. "REPLACE" | "ADD"
