@@ -1,20 +1,27 @@
 
 ### Ashoc-scripts Reports Config
-```
+```javascript
 {
     "rid": "string", // Required. report name "daily_metrics", "district_weekly"
-    "local": "string", // Required. local file path to store and process files
-    "files": [ // Required. File list which has to be downloaded and processed
-        {
-            "result": "string", // Required. Result file's blob path
-            "delta": "string", // Required. DQP's Processed Result file's blob path
-        }
-    ],
-    "drop_based": [ // Optional. Column lists to identify the old data and remove if merge_mode is ADD
-        "string" // Required. Column name
-    ],
-    "merge_mode": "string", // Required. mode of the report process. "REPLACE" | "ADD"
-    "report_age": "string", // Report rollout period type. DAY, WEEK, MONTH, GEN_YEAR, ACADEMIC_YEAR
-    "report_range": "int", // Report rollout period to keep  range
+    "context": {
+        "download_path": "string", // Required. local file path to store and process files
+        "mode": "string", // Required. mode of the report process. "REPLACE" | "ADD"
+        "report_age": "string", // Report rollout period type. DAY, WEEK, MONTH, GEN_YEAR, ACADEMIC_YEAR
+        "report_range": "int", // Report rollout period to keep  range
+    },
+    "merge": { // Required
+        "files": [ // Required. File list which has to be downloaded and processed
+            {
+                "report_path": "string", // Required. Result file's blob path
+                "delta_path": "string", // Required. DQP's Processed Result file's blob path
+            }
+        ],
+        "report_cols": [ // Required. Column list that will be added to the report
+            "string"
+        ],
+        "merge_cols": [ // Optional. Column lists to identify the old data and remove if merge_mode is ADD
+            "string" // Required. Column name
+        ]
+    }
 }
 ```
