@@ -1,5 +1,5 @@
 
-### Ashoc-scripts Reports Config
+### DQP reports processor specification
 ```javascript
 {
     "rid": "string", // Required. report id ("daily_metrics", "district_weekly"...)
