@@ -42,3 +42,18 @@
     "merge_mode": "REPLACE",
 }
 ```
+
+### Overall Content consumption
+```
+{
+    "report_id": "etb",
+    "data_store_location": "/mount/portal_data",
+    "files": [
+        {
+            "main_file_path": "tn/overall_content_consumption.csv",
+            "delta_file_path": "druid-reports/overall_content_consumption/tn/2020-01-24.csv",
+        }
+    ],
+    "merge_mode": "REPLACE",
+}
+```
