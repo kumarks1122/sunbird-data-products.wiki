@@ -1,23 +1,25 @@
-### Daily Metrics
+### Desktop Daily Metrics
 
 ```
 {
-    "id": "daily_metrics",
-    "frequency": "DAY",
-    "basePath": "/mount/portal_data",
-    "rollup": Boolean,
-    "rollupAge": "ACADEMIC_YEAR",
-    "rollupCol": "Date",
-    "rollupRange": 1,
-    "merge": {
-        "files": [
-            {
-                "report_path": "/tn/daily_metrics.csv",
-                "delta_path": "2020-03-05/tn/daily_metrics.csv"
-            }
-        ],
-        "dims": ["Date"]
-    }
+  "id": "desktop_daily_metrics",
+  "frequency": "DAY",
+  "basePath": "/Users/kumar/projects/sunbird-data-products/reports",
+  "rollup": 1,
+  "rollupAge": "ACADEMIC_YEAR",
+  "rollupCol": "Date",
+  "rollupRange": 1,
+  "merge": {
+    "files": [
+      {
+        "reportPath": "/tn/desktop_daily_metrics.csv",
+        "deltaPath": "tn/2020-01-21.csv"
+      }
+    ],
+    "dims": [
+      "Date"
+    ]
+  }
 }
 ```
 
