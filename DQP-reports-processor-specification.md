@@ -8,6 +8,7 @@
     "rollup": Boolean, // Required. true/false
     "rollupAge": "string", // Report rollout period type. DAY, WEEK, MONTH, GEN_YEAR, ACADEMIC_YEAR
     "rollupRange": "int", // Report rollout period to keep  range
+    "rollupCol": "string", // Column for rollup 
     "merge": { // Required
         "files": [ // Required. File list which has to be downloaded and processed
             {
