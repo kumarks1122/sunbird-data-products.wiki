@@ -7,6 +7,7 @@
     "basePath": "/mount/portal_data",
     "rollup": Boolean,
     "rollupAge": "ACADEMIC_YEAR",
+    "rollupCol": "Date",
     "rollupRange": 1,
     "merge": {
         "files": [
