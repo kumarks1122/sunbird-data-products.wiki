@@ -5,7 +5,7 @@
   "id": "desktop_daily_metrics",
   "frequency": "DAY",
   "basePath": "/Users/kumar/projects/sunbird-data-products/reports",
-  "rollup": 1,
+  "rollup": true,
   "rollupAge": "ACADEMIC_YEAR",
   "rollupCol": "Date",
   "rollupRange": 1,
